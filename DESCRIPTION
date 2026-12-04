@@ -1,0 +1,20 @@
+Package: riskpred
+Type: Package
+Title: Cancer Risk Prediction from Complex Family History and Other
+        Data
+Version: 1.0.1
+Authors@R: c(person("James", "Dowty", email="jgdowty@gmail.com", role=c("aut","cre")), person("Robert", "MacInnis", role=c("aut")))
+Description: A batch implementation of the CRISP2 (colorectal risk prediction version 2) colorectal cancer risk prediction model. This model predicts a person's future risk of colorectal cancer based on his or her family's complex history of colorectal cancer and (if available) any polygenic risk scores, lifestyle risk factors or genetic testing in the genes MLH1, MSH2, MSH6, PMS2 or MUTYH.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: clipp
+Config/roxygen2/version: 8.1.0
+Depends: R (>= 3.5)
+NeedsCompilation: no
+Packaged: 2026-11-12 02:11:47 UTC; jdowty
+Author: James Dowty [aut, cre],
+  Robert MacInnis [aut]
+Maintainer: James Dowty <jgdowty@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-04 15:50:48 UTC
